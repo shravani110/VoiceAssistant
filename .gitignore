@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# React Native
+*.jsbundle
+*.apk
+*.aab
+*.ipa
+*.app
+dist/
+build/
+
+# Android
+android/
+.gradle/
+local.properties
+gradlew
+gradlew.bat
+
+# iOS
+ios/
+Pods/
+Podfile.lock
+xcuserdata/
+*.xcworkspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+temp/
+tmp/
+*.log

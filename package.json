@@ -1,0 +1,41 @@
+{
+  "name": "VoiceAssistant",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "lint": "eslint .",
+    "start": "react-native start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@react-native-voice/voice": "^3.2.4",
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-safe-area-context": "^4.8.2",
+    "react-native-tts": "^4.1.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@babel/runtime": "^7.23.0",
+    "@react-native-community/cli": "13.0.0",
+    "@react-native-community/cli-platform-android": "13.0.0",
+    "@react-native-community/cli-platform-ios": "13.0.0",
+    "@react-native/babel-preset": "0.73.21",
+    "@react-native/eslint-config": "0.73.2",
+    "@react-native/metro-config": "0.73.10",
+    "@types/jest": "^29.5.8",
+    "@types/react": "^18.2.37",
+    "@types/react-test-renderer": "^18.0.0",
+    "eslint": "^8.52.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.1.0",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">= 22.11.0"
+  }
+}
